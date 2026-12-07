@@ -78,22 +78,39 @@
   </nav>
   <div id="logo">
     <div class="hero-group">
-      <span class="hero-glow hero-glow-logo" aria-hidden="true"></span>
-      <span class="hero-glow hero-glow-text" aria-hidden="true"></span>
       <span class="hero-glow hero-glow-cta" aria-hidden="true"></span>
-      <a id="logo-mark" href="https://samasama.studio/games/saliendo_de_ficcion/">
-        <img id="araukaaria" src="assets/icons/logo.svg" alt="">
-        <img id="wordmark" src="assets/icons/araukaaria.svg" alt="araukaaria">
-      </a>
-      <button id="cta" aria-label="Play Canto Oscuro">
-        <svg class="cta-icon" viewBox="0 0 57 57" fill="none" aria-hidden="true">
+      <div class="hero-mark">
+        <span class="hero-glow hero-glow-logo" aria-hidden="true"></span>
+        <span class="hero-glow hero-glow-text" aria-hidden="true"></span>
+        <a id="logo-mark" href="https://samasama.studio/games/saliendo_de_ficcion/">
+          <img id="araukaaria" src="assets/icons/logo.svg" alt="">
+          <img id="wordmark" src="assets/icons/araukaaria.svg" alt="araukaaria">
+        </a>
+      </div>
+      <button id="cta" class="presave" aria-label="Pre-save Jugando a ser Dios, out 11 December">
+        <svg class="cta-icon cta-icon-play" viewBox="0 0 57 57" fill="none" aria-hidden="true">
           <rect x="1.36" y="1.36" width="54.28" height="54.28" rx="10.86" stroke="currentColor" stroke-width="2.5" />
           <path d="M23 18V39L40 28.5L23 18Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" />
         </svg>
+        <svg class="cta-icon cta-icon-presave" viewBox="0 0 57 57" fill="none" aria-hidden="true">
+          <rect x="1.36" y="1.36" width="54.28" height="54.28" rx="10.86" stroke="currentColor" stroke-width="2.5" />
+          <path d="M22 35L35 22M25 22H35V32" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
         <span class="cta-eq" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span id="cta-title">Canto Oscuro</span>
-        <span class="cta-note" id="cta-note">Out now</span>
+        <span id="cta-title">Jugando a ser Dios</span>
+        <span class="cta-note" id="cta-note">Out 11 Dec</span>
       </button>
+      <a id="next-show" target="_blank" rel="noopener" hidden>
+        <svg class="next-show-icon" viewBox="0 0 57 57" fill="none" aria-hidden="true">
+          <rect x="1.36" y="1.36" width="54.28" height="54.28" rx="10.86" stroke="currentColor" stroke-width="2.5" />
+          <path d="M15 18H42C43.1 18 44 18.9 44 20V25C42.1 25 40.5 26.6 40.5 28.5C40.5 30.4 42.1 32 44 32V37C44 38.1 43.1 39 42 39H15C13.9 39 13 38.1 13 37V32C14.9 32 16.5 30.4 16.5 28.5C16.5 26.6 14.9 25 13 25V20C13 18.9 13.9 18 15 18Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" />
+          <path d="M34 20.5V37" stroke="currentColor" stroke-width="2.5" stroke-dasharray="2.5 2" />
+        </svg>
+        <span class="next-show-label">Next show</span>
+        <time class="next-show-date"></time>
+        <span class="next-show-place"></span>
+        <span class="next-show-solo" hidden>Solo</span>
+      </a>
     </div>
   </div>
   <div class="section-gap section-gap-after-hero" aria-hidden="true"></div>
@@ -123,7 +140,7 @@
       </div>
       <p>Araukaaria brings Latin American psychedelia to the Baltic: an Argentine-Estonian six-piece from Viljandi, led by Buenos Aires-born songwriter José “Pepi” Prieto. Sung in Spanish and English, the songs move from quiet, close arrangements to long electric builds, rooted in Argentine rock nacional, from Charly García to Mi Amigo Invencible, with a touch of folk.</p>
       <p>The band takes its name from the araucaria, a tree sacred to the Mapuche. <a class="about-inline-link" href="the-name.html">Read Pepi’s story behind the name <svg class="link-arrow" viewBox="21 21 15 15" fill="none" aria-hidden="true"><path d="M22 35L35 22M25 22H35V32" stroke="currentColor" stroke-width="1.54054" stroke-linecap="round" stroke-linejoin="round" /></svg></a></p>
-      <p>The self-titled debut album, <cite>Araukaaria</cite>, arrives 2 April 2027.</p>
+      <p>The new single, “Jugando a ser Dios”, is out 11 December 2026. The self-titled debut album, <cite>Araukaaria</cite>, arrives 2 April 2027.</p>
       <h3 class="subheading">Videos</h3>
       <div class="about-videos">
         <figure class="about-video">
@@ -262,6 +279,7 @@
   <script src="js/video.js"></script>
   <script src="js/load-more.js"></script>
   <script src="js/shows.js"></script>
+  <script src="js/next-show.js"></script>
   <script src="js/press.js"></script>
   <script src="js/shine.js"></script>
   <script src="js/spotify.js"></script>

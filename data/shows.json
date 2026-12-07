@@ -1,6 +1,7 @@
 [
   {"date":"2027-04-02","event":"Album release show","venue":"TBA","city":"Viljandi","country":"Estonia"},
-  {"date":"2026-12-10","event":"Vinoso Sessions Vol. 1 (solo)","venue":"Vinoso vinoteek","city":"Viljandi","country":"Estonia"},
+  {"date":"2026-12-10","event":"Vinoso Sessions Vol. 1 (solo)","venue":"Vinoso vinoteek","city":"Viljandi","country":"Estonia","tickets":"https://fienta.com/et/vinoso-sessions-vol-1-araukaaria-jose-pepi-prieto-solo"},
+  {"date":"2026-12-03","event":"P.E.A.K. (solo)","venue":"Konservatoorium","city":"Viljandi","country":"Estonia"},
   {"date":"2026-08-01","event":"Aindu Aiad","city":"Viljandi","country":"Estonia"},
   {"date":"2026-07-04","event":"Tartu Punch","city":"Tartu","country":"Estonia"},
   {"date":"2026-07-03","event":"Kirikute päevad @ Koeru kirik","city":"Koeru","country":"Estonia"},

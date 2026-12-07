@@ -101,6 +101,14 @@ body {
   isolation: isolate;
 }
 
+/* logo + wordmark with their glows; the glows are placed relative to this box */
+.hero-mark {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
 .hero-glow {
   position: absolute;
   z-index: -1;
@@ -444,7 +452,7 @@ button:focus-visible .button-media {
   display: flex;
   align-items: center;
   gap: 0.75rem;
-  margin-top: 2rem;
+  margin-top: 2.75rem;
   padding: 0;
   border: 0;
   background: none;
@@ -502,6 +510,15 @@ button:focus-visible .button-media {
   display: none;
 }
 
+.cta-icon-presave,
+#cta.presave .cta-icon-play {
+  display: none;
+}
+
+#cta.presave .cta-icon-presave {
+  display: block;
+}
+
 .cta-eq {
   display: none;
   align-items: center;
@@ -552,6 +569,79 @@ button:focus-visible .button-media {
 
 .cta-note::before {
   content: "· ";
+}
+
+#logo #next-show {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.4em;
+  margin-top: 1.25rem;
+  color: #E2FDE1;
+  font-family: "Midnight Motion", system-ui, sans-serif;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: var(--tracking);
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  opacity: 0.5;
+  transition: opacity 0.2s, filter 0.2s;
+}
+
+.next-show-solo[hidden] {
+  display: none;
+}
+
+#logo #next-show[hidden] {
+  display: none;
+}
+
+.next-show-icon {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  margin-right: 0.35rem;
+}
+
+.next-show-date::before,
+.next-show-place::before,
+.next-show-solo::before {
+  content: "· ";
+}
+
+#logo #next-show:focus-visible {
+  opacity: 1;
+  outline: none;
+  filter:
+    drop-shadow(-1px 0 0 #2f6bff)
+    drop-shadow(1.5px -1px 0 rgba(255, 0, 0, 0.6));
+}
+
+@media (hover: hover) {
+  #logo #next-show:hover {
+    opacity: 1;
+    filter:
+      drop-shadow(-1px 0 0 #2f6bff)
+      drop-shadow(1.5px -1px 0 rgba(255, 0, 0, 0.6));
+  }
+}
+
+.hero-group:has(#next-show:not([hidden])) .hero-glow-cta {
+  height: calc(32px + 6rem);
+}
+
+@media (max-width: 640px) {
+  .next-show-icon {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+@media (max-width: 400px) {
+  .next-show-venue {
+    display: none;
+  }
 }
 
 @media (max-width: 640px) {
@@ -662,6 +752,7 @@ button:focus-visible .button-media {
 
 .intro #navbar,
 .intro #cta,
+.intro #next-show,
 .intro .hero-glow-cta {
   visibility: hidden;
 }
@@ -673,6 +764,10 @@ button:focus-visible .button-media {
 .revealed #cta,
 .revealed .hero-glow-cta {
   animation: reveal 0.6s ease 0.15s backwards;
+}
+
+.revealed #next-show {
+  animation: reveal 0.6s ease 0.3s backwards;
 }
 
 @keyframes reveal {
@@ -694,6 +789,16 @@ button:focus-visible .button-media {
   box-sizing: border-box;
   padding-top: calc(15vh + var(--about-fade) / 2);
   padding-top: calc(15svh + var(--about-fade) / 2);
+  padding-bottom: 2rem;
+}
+
+/* logo stays centred; the single and next-show lines sit at the bottom of the photo */
+.home .hero-group {
+  flex: 1;
+}
+
+.home .hero-mark {
+  margin-block: auto;
 }
 
 .home #logo {

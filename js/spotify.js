@@ -1,4 +1,16 @@
 (() => {
+  // Upcoming single: until release day the hero button links to the pre-save page.
+  // From release day it plays the single first, once its Spotify URI is filled in;
+  // with no URI yet it falls back to the first track below.
+  const release = {
+    title: 'Jugando a ser Dios',
+    date: new Date('2026-12-11T00:00:00+02:00'),
+    note: 'Out 11 Dec',
+    label: 'Pre-save Jugando a ser Dios, out 11 December',
+    presave: 'https://distrokid.com/hyperfollow/araukaaria/jugando-a-ser-dios',
+    uri: '',
+  };
+
   const tracks = [
     { title: 'Canto Oscuro', uri: 'spotify:track:6XsbDFfa12v06c7PNjo5TP' },
     { title: 'Slow Down', uri: 'spotify:track:5YoP8dBNFkRsmrQSOWctD2' },
@@ -13,6 +25,10 @@
   if (!bar || !cta) return;
   const ctaTitle = document.getElementById('cta-title');
   const ctaNote = document.getElementById('cta-note');
+
+  const presave = Date.now() < release.date;
+  if (!presave && release.uri) tracks.unshift({ title: release.title, uri: release.uri });
+  cta.classList.toggle('presave', presave);
 
   let controller = null;
   let playWhenReady = false;
@@ -41,14 +57,24 @@
       cta.removeAttribute('aria-label');
       ctaTitle.textContent = tracks[index].title;
       ctaNote.textContent = paused ? 'Paused' : 'Now playing';
+    } else if (presave) {
+      cta.setAttribute('aria-label', release.label);
+      ctaTitle.textContent = release.title;
+      ctaNote.textContent = release.note;
     } else {
-      cta.setAttribute('aria-label', 'Play Canto Oscuro');
-      ctaTitle.textContent = 'Canto Oscuro';
+      cta.setAttribute('aria-label', `Play ${tracks[0].title}`);
+      ctaTitle.textContent = tracks[0].title;
       ctaNote.textContent = 'Out now';
     }
   }
 
+  updateLine();
+
   cta.addEventListener('click', () => {
+    if (presave) {
+      window.open(release.presave, '_blank', 'noopener');
+      return;
+    }
     bar.classList.add('open');
     if (!controller) playWhenReady = true;
     else if (index === 0) controller.play();
