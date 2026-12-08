@@ -3735,6 +3735,7 @@ body:has(#press-kit) .section-gap {
   .kit-toggle,
   .kit-download,
   .video-copy,
+  .kit-copy,
   .lightbox,
   .rider-print-header {
     display: none !important;
