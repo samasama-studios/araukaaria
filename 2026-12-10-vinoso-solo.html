@@ -5,19 +5,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width">
   <title>Solo press kit | Araukaaria</title>
-  <meta name="description" content="Araukaaria (solo) press kit: José “Pepi” Prieto live at Vinoso Sessions Vol. 1, Viljandi, 10 December 2026. Bio, show info and photos.">
+  <meta name="description" content="Araukaaria (solo) press kit: José “Pepi” Prieto live at Vinoso Sessions Vol. 1, Viljandi, 10 December 2026. Bio, show info, photos and rider.">
   <meta name="robots" content="noindex, nofollow">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Araukaaria">
   <meta property="og:title" content="Solo press kit – Araukaaria">
-  <meta property="og:description" content="José “Pepi” Prieto solo at Vinoso, Viljandi, 10 December 2026. Bio, show info and photos.">
+  <meta property="og:description" content="José “Pepi” Prieto solo at Vinoso, Viljandi, 10 December 2026. Bio, show info, photos and rider.">
   <meta property="og:url" content="https://araukaaria.ee/2026-12-10-vinoso-solo.html">
   <meta property="og:image" content="https://araukaaria.ee/assets/photos/web/2026-12-10-vinoso-solo-portrait-1600.jpg">
   <meta property="og:image:width" content="1600">
   <meta property="og:image:height" content="2400">
   <meta property="og:image:alt" content="José “Pepi” Prieto in a long black coat and patterned scarf on wooden steps, in black and white.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:description" content="José “Pepi” Prieto solo at Vinoso, Viljandi, 10 December 2026. Bio, show info and photos.">
+  <meta name="twitter:description" content="José “Pepi” Prieto solo at Vinoso, Viljandi, 10 December 2026. Bio, show info, photos and rider.">
   <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
   <link rel="preload" href="assets/fonts/MidnightMotion-Medium.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="assets/fonts/MidnightMotion-Light.ttf" as="font" type="font/ttf" crossorigin>
@@ -91,12 +91,13 @@
       <h2 class="kit-title" id="kit-heading"><span lang="et">Soolo pressimapp</span><span lang="en">Solo press kit</span></h2>
       <p class="kit-print-row"><button class="kit-toggle kit-lang" type="button" role="switch" aria-checked="false" aria-label="English" hidden><span class="kit-toggle-off">ET</span> <span class="kit-switch" aria-hidden="true"></span> <span class="kit-toggle-on">EN</span></button></p>
     </div>
-    <p class="kit-intro" lang="et">Araukaaria (soolo): José „Pepi“ Prieto elavalt Vinoso Sessions Vol. 1 õhtul. Korraldajatele ja ajakirjanikele: tutvustus, kontserdi info ja fotod.<br>Muude küsimustega kirjuta aadressil <a data-link="email" data-link-text></a>.</p>
-    <p class="kit-intro" lang="en">Araukaaria (solo): José “Pepi” Prieto live at Vinoso Sessions Vol. 1. For promoters and press: bios, show info and photos.<br>Anything else, write to <a data-link="email" data-link-text></a>.</p>
+    <p class="kit-intro" lang="et">Araukaaria (soolo): José „Pepi“ Prieto elavalt Vinoso Sessions Vol. 1 õhtul. Korraldajatele ja ajakirjanikele: tutvustus, kontserdi info, fotod ja tehniline raider.<br>Muude küsimustega kirjuta aadressil <a data-link="email" data-link-text></a>.</p>
+    <p class="kit-intro" lang="en">Araukaaria (solo): José “Pepi” Prieto live at Vinoso Sessions Vol. 1. For promoters and press: bios, show info, photos and the technical rider.<br>Anything else, write to <a data-link="email" data-link-text></a>.</p>
     <nav class="kit-contents" aria-label="On this page">
       <a href="#kit-bio"><span lang="et">Tutvustus</span><span lang="en">Bio</span></a>
       <a href="#kit-show"><span lang="et">Kontsert</span><span lang="en">Show</span></a>
       <a href="#kit-photos"><span lang="et">Fotod</span><span lang="en">Photos</span></a>
+      <a href="#rider"><span lang="et">Raider</span><span lang="en">Rider</span></a>
     </nav>
 
     <h2 class="kit-heading" id="kit-bio"><span lang="et">Tutvustus</span><span lang="en">Bio</span></h2>
@@ -182,6 +183,42 @@
         </div>
       </li>
     </ul>
+
+    <h2 class="kit-heading" id="rider" data-rider="data/2026-12-10-vinoso-solo-rider.json"><span lang="et">Tehniline raider</span><span lang="en">Technical rider</span></h2>
+    <div class="rider-block rider-block-show">
+      <h3 class="subheading"><span lang="et">Kontserdi info</span><span lang="en">Show info</span></h3>
+      <div class="rider-groups" id="rider-show"></div>
+    </div>
+    <div class="rider-block rider-block-equipment">
+      <h3 class="subheading"><span lang="et">Tehnika</span><span lang="en">Equipment</span></h3>
+      <div class="rider-groups" id="rider-equipment"></div>
+    </div>
+    <div class="rider-block rider-block-comments">
+      <h3 class="subheading"><span lang="et">Märkused</span><span lang="en">Comments</span></h3>
+      <div id="rider-comments"></div>
+    </div>
+    <div class="rider-block rider-block-plot">
+      <h3 class="subheading rider-plot-heading"><span lang="et">Lavaplaan</span><span lang="en">Stage plot</span></h3>
+      <div class="rider-plot-wrap">
+        <div class="rider-plot" id="rider-plot">
+          <img src="assets/press/2026-12-10-vinoso-solo-stage-plot-light.svg" width="1400" height="860" loading="lazy" decoding="async"
+            alt="Lavaplaan: Pepi keskel vokaalmikrofoni ja lavamonitoriga, tema ees pedaalilaud; vasakul elektrikitarr ja mikrofoniga kitarrivõimendi; paremal akustiline kitarr mikrofoniga, ukulele klipsmikrofoniga ja Yamaha Electone B-205; PA kõlarid lava esinurkades."
+            data-alt-en="Stage plot: Pepi centre with his vocal mic and a floor monitor, the pedalboard in front of him; electric guitar and the miked guitar amp stage right; acoustic guitar with its mic, ukulele with a clip mic and the Yamaha Electone B-205 stage left; PA speakers at the front corners.">
+          <div class="rider-plot-labels" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+    <div class="rider-block rider-block-inputs">
+      <h3 class="subheading"><span lang="et">Sisendite nimekiri</span><span lang="en">Input list</span></h3>
+      <div class="rider-table-wrap">
+        <table class="rider-inputs">
+          <thead>
+            <tr><th scope="col">Ch.</th><th scope="col"><span lang="et">Pill</span><span lang="en">Instrument</span></th><th scope="col"><span lang="et">Mikrofon / liin</span><span lang="en">Mic / line</span></th><th scope="col"><span lang="et">Alus</span><span lang="en">Stand</span></th></tr>
+          </thead>
+          <tbody id="rider-inputs"></tbody>
+        </table>
+      </div>
+    </div>
   </section>
   </main>
   <div class="section-gap section-gap-footer" aria-hidden="true"></div>
@@ -208,6 +245,7 @@
   <script src="js/links.js"></script>
   <script src="js/menu.js"></script>
   <script src="js/download-all.js"></script>
+  <script src="js/rider.js"></script>
   <script src="js/lightbox.js"></script>
   <script src="js/lang-toggle.js"></script>
   <script src="js/copy-text.js"></script>

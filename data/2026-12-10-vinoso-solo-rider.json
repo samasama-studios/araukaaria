@@ -1,0 +1,370 @@
+{
+  "showInfo": [
+    {
+      "title": {
+        "et": "Ajakava",
+        "en": "Timing"
+      },
+      "items": [
+        {
+          "et": "Saabumine ja helikontroll: kokkuleppel",
+          "en": "Load-in and soundcheck: to be agreed"
+        },
+        {
+          "et": "Algus kell 20.00",
+          "en": "Starts at 20:00"
+        }
+      ]
+    },
+    {
+      "title": {
+        "et": "Laval",
+        "en": "On stage"
+      },
+      "items": [
+        {
+          "et": "1 muusik: José „Pepi“ Prieto",
+          "en": "1 musician: José “Pepi” Prieto"
+        }
+      ]
+    },
+    {
+      "title": {
+        "et": "Heli",
+        "en": "Sound"
+      },
+      "items": [
+        {
+          "et": "Helitehnik toob PA ja oma puldi. Pepil laval pulti pole: kõik viis sisendit lähevad otse helitehniku pulti.",
+          "en": "The sound engineer brings the PA and his own mixer. Pepi has no mixer on stage: all five inputs go straight to the engineer’s desk."
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    {
+      "title": {
+        "et": "Pepi toob kaasa",
+        "en": "Pepi brings"
+      },
+      "items": [
+        {
+          "et": "1 × Elektrikitarr ja pedaalilaud",
+          "en": "1 × Electric guitar and pedalboard"
+        },
+        {
+          "et": "1 × Kitarrivõimendi",
+          "en": "1 × Guitar amp"
+        },
+        {
+          "et": "1 × Akustiline kitarr",
+          "en": "1 × Acoustic guitar"
+        },
+        {
+          "et": "1 × Ukulele",
+          "en": "1 × Ukulele"
+        },
+        {
+          "et": "1 × Yamaha Electone B-205 orel",
+          "en": "1 × Yamaha Electone B-205 organ"
+        },
+        {
+          "et": "1 × Shure Beta 57A vokaalmikrofon (oma)",
+          "en": "1 × Shure Beta 57A vocal microphone (his own)"
+        },
+        {
+          "et": "2 × Kitarrialus",
+          "en": "2 × Guitar stands"
+        },
+        {
+          "et": "Oma pillide kaablid ja pikendusjuhtmed",
+          "en": "Cables and extension cords for his own gear"
+        }
+      ]
+    },
+    {
+      "title": {
+        "et": "Vajalik kohapeal",
+        "en": "Needed from the venue"
+      },
+      "items": [
+        {
+          "et": "PA, pult ja helitehnik",
+          "en": "PA, mixer and sound engineer"
+        },
+        {
+          "et": "1 × Shure SM57 lühikese alusega (kitarrivõimendi)",
+          "en": "1 × Shure SM57 on a short stand (guitar amp)"
+        },
+        {
+          "et": "1 × Shure SM57 lühikese poomiga alusel (akustiline kitarr)",
+          "en": "1 × Shure SM57 on a short boom stand (acoustic guitar)"
+        },
+        {
+          "et": "1 × DPA klipsmikrofon, nt DPA 4099 (ukulele)",
+          "en": "1 × DPA clip microphone, e.g. DPA 4099 (ukulele)"
+        },
+        {
+          "et": "1 × Pikk poomiga mikrofonialus (vokaal)",
+          "en": "1 × Long boom microphone stand (vocals)"
+        },
+        {
+          "et": "4 × XLR-mikrofonikaabel ja 1 × XLR-kaabel orelile",
+          "en": "4 × XLR mic cables and 1 × XLR cable for the organ"
+        },
+        {
+          "et": "1 × Lavamonitor, monitorimiks saalipuldist",
+          "en": "1 × Floor monitor with a monitor mix from FOH"
+        },
+        {
+          "et": "Pistikupesad lava lähedal",
+          "en": "Power outlets near the stage"
+        },
+        {
+          "et": "Põrandaruum ühele muusikule, orelile ja kahele PA kõlarile",
+          "en": "Floor space for one musician, the organ and two PA speakers"
+        }
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "et": "Selles setis pole sülearvutit ega Tascami: kõik pillid on live’is ja lähevad otse saalipulti.",
+      "en": "No laptop or Tascam in this set: everything is played live and goes straight to the FOH desk."
+    },
+    {
+      "et": "Pepi laulab oma Shure Beta 57A mikrofoniga.",
+      "en": "Pepi sings on his own Shure Beta 57A."
+    },
+    {
+      "et": "Kitarrivõimendi kõlab laval, mikrofon on salvestamiseks ja PA-ga tasakaalustamiseks.",
+      "en": "The guitar amp is heard on stage; its mic is for the recording and for balancing it with the PA."
+    },
+    {
+      "et": "Akustilisel kitarril ja ukulelel pole pillisisendit, mõlemad vajavad mikrofoni. Ukulelele sobib kõige paremini klipsmikrofon (DPA 4099), et Pepi saaks laulmise ajal liikuda.",
+      "en": "The acoustic guitar and the ukulele have no pickups, so both need a mic. A clip mic (DPA 4099) suits the ukulele best, so Pepi can move while he sings."
+    },
+    {
+      "et": "Yamaha Electone B-205 XLR-väljund läheb otse pulti, DI-d pole vaja. Palun lülita sellel kanalil fantoomtoide välja.",
+      "en": "The Yamaha Electone B-205 XLR out goes straight into the desk, no DI needed. Please keep phantom power off on that channel."
+    },
+    {
+      "et": "Pepi vajab üht lavamonitori, kuhu tuleb monitorimiks saalipuldist.",
+      "en": "Pepi needs one floor monitor, fed with a monitor mix from the FOH desk."
+    },
+    {
+      "et": "Electone on suur kapp-orel: palun jäta talle laval ruumi ja vaba tee sisse kandmiseks.",
+      "en": "The Electone is a full console organ: please keep floor space for it and a clear path to carry it in."
+    }
+  ],
+  "inputs": [
+    {
+      "ch": 1,
+      "instrument": {
+        "et": "Vokaal (Pepi)",
+        "en": "Vocals (Pepi)"
+      },
+      "source": {
+        "et": "Shure Beta 57A (oma)",
+        "en": "Shure Beta 57A (own)"
+      },
+      "stand": {
+        "et": "Pikk poom",
+        "en": "Long boom"
+      }
+    },
+    {
+      "ch": 2,
+      "instrument": {
+        "et": "Kitarrivõimendi",
+        "en": "Guitar amp"
+      },
+      "source": "Shure SM57",
+      "stand": {
+        "et": "Lühike",
+        "en": "Short"
+      }
+    },
+    {
+      "ch": 3,
+      "instrument": {
+        "et": "Akustiline kitarr",
+        "en": "Acoustic guitar"
+      },
+      "source": "Shure SM57",
+      "stand": {
+        "et": "Lühike poom",
+        "en": "Short boom"
+      }
+    },
+    {
+      "ch": 4,
+      "instrument": "Ukulele",
+      "source": "DPA 4099 (48 V)",
+      "stand": {
+        "et": "Klips",
+        "en": "Clip"
+      }
+    },
+    {
+      "ch": 5,
+      "instrument": "Yamaha Electone B-205",
+      "source": {
+        "et": "Liin (XLR), otse pulti",
+        "en": "Line (XLR), straight in"
+      },
+      "stand": ""
+    }
+  ],
+  "stagePlot": {
+    "width": 1400,
+    "height": 860,
+    "labels": [
+      {
+        "type": "zone",
+        "text": {
+          "et": "Tagaosa paremal",
+          "en": "Upstage right"
+        },
+        "x": 30,
+        "y": 35,
+        "align": "start"
+      },
+      {
+        "type": "zone",
+        "text": {
+          "et": "Tagaosa keskel",
+          "en": "Upstage center"
+        },
+        "x": 700,
+        "y": 35
+      },
+      {
+        "type": "zone",
+        "text": {
+          "et": "Tagaosa vasakul",
+          "en": "Upstage left"
+        },
+        "x": 1370,
+        "y": 35,
+        "align": "end"
+      },
+      {
+        "type": "zone",
+        "text": {
+          "et": "Publik ↓",
+          "en": "Audience ↓"
+        },
+        "x": 700,
+        "y": 825
+      },
+      {
+        "type": "person",
+        "text": "Pepi",
+        "x": 675,
+        "y": 343
+      },
+      {
+        "type": "item",
+        "text": {
+          "et": "Kitarrivõimendi",
+          "en": "Guitar amp"
+        },
+        "x": 530,
+        "y": 152
+      },
+      {
+        "type": "item",
+        "text": {
+          "et": "Elektrikitarr",
+          "en": "Electric guitar"
+        },
+        "x": 400,
+        "y": 488
+      },
+      {
+        "type": "item",
+        "text": {
+          "et": "Pedaalilaud",
+          "en": "Pedalboard"
+        },
+        "x": 572,
+        "y": 638
+      },
+      {
+        "type": "item",
+        "text": {
+          "et": "Lavamonitor",
+          "en": "Floor monitor"
+        },
+        "x": 765,
+        "y": 670
+      },
+      {
+        "type": "item",
+        "text": {
+          "et": "Akustiline kitarr",
+          "en": "Acoustic guitar"
+        },
+        "x": 860,
+        "y": 183
+      },
+      {
+        "type": "item",
+        "text": "Ukulele",
+        "x": 975,
+        "y": 212
+      },
+      {
+        "type": "item",
+        "text": "Yamaha Electone B-205",
+        "x": 983,
+        "y": 630
+      },
+      {
+        "type": "item",
+        "text": "PA",
+        "x": 145,
+        "y": 750
+      },
+      {
+        "type": "item",
+        "text": "PA",
+        "x": 1255,
+        "y": 750
+      },
+      {
+        "type": "input",
+        "text": "CH 1",
+        "x": 672,
+        "y": 612
+      },
+      {
+        "type": "input",
+        "text": "CH 2",
+        "x": 575,
+        "y": 360
+      },
+      {
+        "type": "input",
+        "text": "CH 3",
+        "x": 849,
+        "y": 480
+      },
+      {
+        "type": "input",
+        "text": "CH 4 (DPA)",
+        "x": 1005,
+        "y": 300,
+        "align": "start"
+      },
+      {
+        "type": "input",
+        "text": "CH 5",
+        "x": 1100,
+        "y": 555,
+        "align": "start"
+      }
+    ]
+  }
+}
