@@ -1,12 +1,27 @@
 (() => {
   const section = document.getElementById('rider');
   if (!section) return;
+  const source = section.dataset.rider || 'data/rider.json';
+
+  function localized(value, format = text => text) {
+    if (typeof value !== 'object') return [format(String(value))];
+    return Object.entries(value).map(([lang, text]) => {
+      const span = document.createElement('span');
+      span.lang = lang;
+      span.textContent = format(text);
+      return span;
+    });
+  }
+
+  const firstText = value => typeof value === 'object' ? Object.values(value)[0] : value;
+  const countOf = value => firstText(value).match(/^(\d+) × /)?.[1];
+  const withoutCount = text => text.replace(/^\d+ × /, '');
 
   function group({ title, items }) {
     const div = document.createElement('div');
     div.className = 'rider-group';
     const heading = document.createElement('h4');
-    heading.textContent = title;
+    heading.append(...localized(title));
     div.append(heading, groupItems(items));
     return div;
   }
@@ -14,17 +29,16 @@
   function groupItems(items) {
     const ul = document.createElement('ul');
     ul.className = 'rider-items';
-    const counted = items.some(text => /^\d+ × /.test(text));
-    items.forEach(text => {
+    items.forEach(item => {
       const li = document.createElement('li');
-      const [, count, rest] = text.match(/^(?:(\d+) × )?(.*)$/);
-      if (counted) {
+      const count = countOf(item);
+      if (count) {
         const qty = document.createElement('span');
         qty.className = 'rider-qty';
-        qty.textContent = count ? `${count}×` : '';
+        qty.textContent = `${count}×`;
         li.append(qty);
       }
-      li.append(rest);
+      li.append(...localized(item, withoutCount));
       ul.append(li);
     });
     return ul;
@@ -33,9 +47,9 @@
   function list(items) {
     const ul = document.createElement('ul');
     ul.className = 'rider-list';
-    items.forEach(text => {
+    items.forEach(item => {
       const li = document.createElement('li');
-      li.textContent = text;
+      li.append(...localized(item));
       ul.append(li);
     });
     return ul;
@@ -43,12 +57,14 @@
 
   function inputRow(input) {
     const tr = document.createElement('tr');
-    [input.ch, input.instrument, input.source, input.stand || '–', input.effects || '–', input.plot]
-      .forEach(text => {
-        const td = document.createElement('td');
-        td.textContent = text;
-        tr.append(td);
-      });
+    const cells = [input.ch, input.instrument, input.source, input.stand || '–'];
+    if ('effects' in input) cells.push(input.effects || '–');
+    if ('plot' in input) cells.push(input.plot);
+    cells.forEach(value => {
+      const td = document.createElement('td');
+      td.append(...localized(value));
+      tr.append(td);
+    });
     return tr;
   }
 
@@ -59,16 +75,16 @@
       const span = document.createElement('span');
       span.className = `rider-plot-label rider-plot-${type}`;
       if (align) span.classList.add(`rider-plot-${align}`);
-      span.textContent = text;
+      span.append(...localized(text));
       span.style.left = `${(x / width) * 100}%`;
       span.style.top = `${(y / height) * 100}%`;
       return span;
     }));
   }
 
-  fetch('data/rider.json')
+  fetch(source)
     .then(response => {
-      if (!response.ok) throw new Error(`rider.json: ${response.status}`);
+      if (!response.ok) throw new Error(`${source}: ${response.status}`);
       return response.json();
     })
     .then(rider => {

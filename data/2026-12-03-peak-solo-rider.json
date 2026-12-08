@@ -1,0 +1,356 @@
+{
+  "showInfo": [
+    {
+      "title": {
+        "et": "Ajakava",
+        "en": "Timing"
+      },
+      "items": [
+        {
+          "et": "Seti pikkus: 10 minutit",
+          "en": "Set length: 10 minutes"
+        },
+        {
+          "et": "Algus kell 21.30",
+          "en": "Starts at 21:30"
+        },
+        {
+          "et": "Saabumine ja helikontroll: kokkuleppel",
+          "en": "Load-in and soundcheck: to be agreed"
+        }
+      ]
+    },
+    {
+      "title": {
+        "et": "Laval",
+        "en": "On stage"
+      },
+      "items": [
+        {
+          "et": "1 muusik: José „Pepi“ Prieto",
+          "en": "1 musician: José “Pepi” Prieto"
+        }
+      ]
+    },
+    {
+      "title": {
+        "et": "Heli",
+        "en": "Sound"
+      },
+      "items": [
+        {
+          "et": "Pepi miksib laval oma Tascam Model 12 puldiga ja saadab helitehnikule kolm asja: Tascami stereoväljundi, vokaali (Y-jagaja järel) ja kitarrivõimendi mikrofoni.",
+          "en": "Pepi mixes on stage on his Tascam Model 12 and sends the sound engineer three things: the Tascam stereo out, his vocal (after the Y-split) and the guitar amp mic."
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    {
+      "title": {
+        "et": "Pepi toob kaasa",
+        "en": "Pepi brings"
+      },
+      "items": [
+        {
+          "et": "1 × Elektrikitarr ja pedaalilaud",
+          "en": "1 × Electric guitar and pedalboard"
+        },
+        {
+          "et": "1 × Kitarrivõimendi",
+          "en": "1 × Guitar amp"
+        },
+        {
+          "et": "1 × Ukulele",
+          "en": "1 × Ukulele"
+        },
+        {
+          "et": "1 × Yamaha Electone B-205 orel",
+          "en": "1 × Yamaha Electone B-205 organ"
+        },
+        {
+          "et": "1 × Tascam Model 12 pult",
+          "en": "1 × Tascam Model 12 mixer"
+        },
+        {
+          "et": "1 × Kõrvaklapid (klikk)",
+          "en": "1 × Headphones (click)"
+        },
+        {
+          "et": "1 × Shure Beta 57A vokaalmikrofon (oma)",
+          "en": "1 × Shure Beta 57A vocal microphone (his own)"
+        },
+        {
+          "et": "1 × Y-jagaja (vokaal)",
+          "en": "1 × Y-split cable (vocals)"
+        },
+        {
+          "et": "Oma pillide kaablid ja pikendusjuhtmed",
+          "en": "Cables and extension cords for his own gear"
+        }
+      ]
+    },
+    {
+      "title": {
+        "et": "Vajalik kohapeal",
+        "en": "Needed from the venue"
+      },
+      "items": [
+        {
+          "et": "PA ja helitehnik",
+          "en": "PA and sound engineer"
+        },
+        {
+          "et": "1 × DPA klipsmikrofon (ukulele, Pepi Tascami)",
+          "en": "1 × DPA clip microphone (ukulele, into Pepi’s Tascam)"
+        },
+        {
+          "et": "1 × Ukulelehoidja, mis kinnitub vokaali mikrofonialusele (nagu viiulihoidja)",
+          "en": "1 × Ukulele holder that clamps onto the vocal mic stand (violin-style)"
+        },
+        {
+          "et": "1 × Pillimikrofon, nt Shure SM57, lühikese alusega (kitarrivõimendi)",
+          "en": "1 × Instrument microphone, e.g. Shure SM57, on a short stand (guitar amp)"
+        },
+        {
+          "et": "1 × Pikk poomiga mikrofonialus (vokaal)",
+          "en": "1 × Long boom microphone stand (vocals)"
+        },
+        {
+          "et": "1 × Kitarrialus (elektrikitarr)",
+          "en": "1 × Guitar stand (electric guitar)"
+        },
+        {
+          "et": "2 × XLR-liinisisend (Tascam L/R)",
+          "en": "2 × XLR line inputs (Tascam L/R)"
+        },
+        {
+          "et": "1 × Lavamonitor, monitorimiks saalipuldist",
+          "en": "1 × Floor monitor with a monitor mix from FOH"
+        },
+        {
+          "et": "Pistikupesad lava lähedal",
+          "en": "Power outlets near the stage"
+        },
+        {
+          "et": "Põrandaruum ühele muusikule ja orelile",
+          "en": "Floor space for one musician and the organ"
+        }
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "et": "Tascam Model 12 on Pepiga laval. Selle stereoväljundis on Yamaha Electone B-205 (otse pulti, DI-d pole vaja) ja ukulele.",
+      "en": "The Tascam Model 12 is on stage with Pepi. Its stereo out carries the Yamaha Electone B-205 (straight in, no DI needed) and the ukulele."
+    },
+    {
+      "et": "Tascam Model 12 stereoväljund on balansseeritud liinitasemel XLR-pistikutega, DI-d pole vaja.",
+      "en": "The Tascam Model 12 stereo out is balanced line level on XLR, so no DI is needed."
+    },
+    {
+      "et": "Pepi laulab oma Shure Beta 57A mikrofoniga. Vokaal jagatakse Y-kaabliga: üks haru läheb saalipulti, teine Pepi Tascami.",
+      "en": "Pepi sings on his own Shure Beta 57A. The vocal is split with a Y-cable: one leg goes to FOH, the other to Pepi’s Tascam."
+    },
+    {
+      "et": "Pepi vajab üht lavamonitori, kuhu tuleb monitorimiks saalipuldist. Klikki kuulab ta kõrvaklappidest oma Tascami kaudu.",
+      "en": "Pepi needs one floor monitor, fed with a monitor mix from the FOH desk. He hears the click on headphones from his Tascam."
+    },
+    {
+      "et": "Ukulele ripub vokaali mikrofonialusel hoidjas ja vajab DPA klipsmikrofoni, mis läheb Pepi Tascami.",
+      "en": "The ukulele hangs in a holder on the vocal mic stand and needs a DPA clip mic, which goes into Pepi’s Tascam."
+    },
+    {
+      "et": "Kitarrivõimendi palun mikrofoniga võimendada.",
+      "en": "Please mic the guitar amp."
+    },
+    {
+      "et": "Electone on suur kapp-orel: palun jäta talle laval ruumi ja vaba tee sisse kandmiseks.",
+      "en": "The Electone is a full console organ: please keep floor space for it and a clear path to carry it in."
+    }
+  ],
+  "inputs": [
+    {
+      "ch": 1,
+      "instrument": {
+        "et": "Vokaal (Pepi)",
+        "en": "Vocals (Pepi)"
+      },
+      "source": {
+        "et": "Shure Beta 57A (oma), Y-jagaja järel",
+        "en": "Shure Beta 57A (own), after the Y-split"
+      },
+      "stand": {
+        "et": "Pikk poom",
+        "en": "Long boom"
+      }
+    },
+    {
+      "ch": 2,
+      "instrument": {
+        "et": "Kitarrivõimendi",
+        "en": "Guitar amp"
+      },
+      "source": "Shure SM57",
+      "stand": {
+        "et": "Lühike",
+        "en": "Short"
+      }
+    },
+    {
+      "ch": 3,
+      "instrument": {
+        "et": "Tascam Model 12 L (Electone, ukulele)",
+        "en": "Tascam Model 12 L (Electone, ukulele)"
+      },
+      "source": {
+        "et": "Liin (XLR)",
+        "en": "Line (XLR)"
+      },
+      "stand": ""
+    },
+    {
+      "ch": 4,
+      "instrument": {
+        "et": "Tascam Model 12 R (Electone, ukulele)",
+        "en": "Tascam Model 12 R (Electone, ukulele)"
+      },
+      "source": {
+        "et": "Liin (XLR)",
+        "en": "Line (XLR)"
+      },
+      "stand": ""
+    }
+  ],
+  "stagePlot": {
+    "width": 1400,
+    "height": 860,
+    "labels": [
+      {
+        "type": "zone",
+        "text": {
+          "et": "Tagaosa paremal",
+          "en": "Upstage right"
+        },
+        "x": 30,
+        "y": 35,
+        "align": "start"
+      },
+      {
+        "type": "zone",
+        "text": {
+          "et": "Tagaosa keskel",
+          "en": "Upstage center"
+        },
+        "x": 700,
+        "y": 35
+      },
+      {
+        "type": "zone",
+        "text": {
+          "et": "Tagaosa vasakul",
+          "en": "Upstage left"
+        },
+        "x": 1370,
+        "y": 35,
+        "align": "end"
+      },
+      {
+        "type": "zone",
+        "text": {
+          "et": "Publik ↓",
+          "en": "Audience ↓"
+        },
+        "x": 700,
+        "y": 825
+      },
+      {
+        "type": "person",
+        "text": "Pepi",
+        "x": 790,
+        "y": 405
+      },
+      {
+        "type": "item",
+        "text": {
+          "et": "Kitarrivõimendi",
+          "en": "Guitar amp"
+        },
+        "x": 667,
+        "y": 228
+      },
+      {
+        "type": "item",
+        "text": {
+          "et": "Elektrikitarr",
+          "en": "Electric guitar"
+        },
+        "x": 795,
+        "y": 103
+      },
+      {
+        "type": "item",
+        "text": "Tascam Model 12",
+        "x": 470,
+        "y": 545,
+        "align": "end"
+      },
+      {
+        "type": "item",
+        "text": {
+          "et": "Pedaalilaud",
+          "en": "Pedalboard"
+        },
+        "x": 551,
+        "y": 476
+      },
+      {
+        "type": "item",
+        "text": "Ukulele",
+        "x": 757,
+        "y": 635
+      },
+      {
+        "type": "item",
+        "text": "Yamaha Electone B-205",
+        "x": 890,
+        "y": 640
+      },
+      {
+        "type": "item",
+        "text": "VOX",
+        "x": 689,
+        "y": 635
+      },
+      {
+        "type": "item",
+        "text": {
+          "et": "Lavamonitor",
+          "en": "Floor monitor"
+        },
+        "x": 800,
+        "y": 727,
+        "align": "start"
+      },
+      {
+        "type": "input",
+        "text": "CH 1",
+        "x": 689,
+        "y": 659
+      },
+      {
+        "type": "input",
+        "text": "CH 2",
+        "x": 667,
+        "y": 252
+      },
+      {
+        "type": "input",
+        "text": "CH 3–4",
+        "x": 470,
+        "y": 575,
+        "align": "end"
+      }
+    ]
+  }
+}

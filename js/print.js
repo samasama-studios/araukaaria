@@ -49,7 +49,7 @@
       const title = document.title;
       const mode = button.dataset.print;
       root.classList.toggle('print-rider', mode === 'rider');
-      document.title = titles[mode];
+      document.title = button.dataset.title || titles[mode];
       addEventListener('afterprint', () => {
         root.classList.remove('print-rider');
         document.title = title;

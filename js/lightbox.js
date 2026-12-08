@@ -77,9 +77,16 @@
 
   const plot = document.getElementById('rider-plot');
   const riderPrint = document.querySelector('.kit-print[data-print="rider"]');
+  const plotScope = plot?.closest('[data-lang-scope]');
+  const scoped = node => {
+    if (!plotScope) return node;
+    node.dataset.langScope = '';
+    node.lang = plotScope.lang;
+    return node;
+  };
   if (plot) {
     zoomable(plot, 'Enlarge stage plot', () => [
-      clean(plot.cloneNode(true)),
+      scoped(clean(plot.cloneNode(true))),
       riderPrint && !riderPrint.hidden ? [action('Save rider as PDF', () => {
         dialog.close();
         riderPrint.click();

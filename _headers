@@ -6,3 +6,6 @@
 
 /assets/photos/web/2026-*
   X-Robots-Tag: noindex
+
+/assets/press/2026-*
+  X-Robots-Tag: noindex
